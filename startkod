@@ -1,0 +1,5 @@
+stefan@stefan:~/Hämtningar/delningsfilter_sim)$ python3 -m venv venv
+stefan@stefan:~/Hämtningar/delningsfilter_sim)$ source venv/bin/activate
+(venv) stefan@stefan:~/Hämtningar/delningsfilter_sim)$ pytest -v
+pytest -v
+python main.py

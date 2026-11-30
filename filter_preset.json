@@ -1,0 +1,54 @@
+{
+  "impedance_ohm": 8.0,
+  "impedanser": {
+    "bas": 5.0,
+    "mellan": 15.0,
+    "diskant": 3.0
+  },
+  "polaritet": {
+    "bas": 1,
+    "mellan": -1,
+    "diskant": 1
+  },
+  "dcr_esr_aktiv": false,
+  "bas": [
+    {
+      "typ": "serie_L",
+      "varde_mH": 2.7
+    },
+    {
+      "typ": "parallell_C",
+      "varde_uF": 68.0
+    }
+  ],
+  "mellan": [
+    {
+      "typ": "serie_C",
+      "varde_uF": 18.0
+    },
+    {
+      "typ": "parallell_L",
+      "varde_mH": 22.0
+    },
+    {
+      "typ": "serie_L",
+      "varde_mH": 1.8
+    },
+    {
+      "typ": "notch_rlc",
+      "varde_mH": 0.18,
+      "varde_uF": 0.56,
+      "varde_ohm": 8.2
+    }
+  ],
+  "diskant": [
+    {
+      "typ": "serie_C",
+      "varde_uF": 12.0
+    },
+    {
+      "typ": "parallell_L",
+      "varde_mH": 0.15
+    }
+  ]
+}
